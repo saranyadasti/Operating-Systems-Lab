@@ -237,7 +237,7 @@ rmdir subdir
 ```
 ## 3. FILE COMMANDS
 
-```bash
+```bash 
 # 30. Create a file with contents
 cat > file1
 ```
